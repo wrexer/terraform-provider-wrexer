@@ -12,7 +12,7 @@ Manage Wrexer Cloud resources declaratively as a **platform user** using Terrafo
 
 ## Usage (Terraform Registry)
 
-Once published at `registry.terraform.io/wrexer/wrexer`:
+Published on the Terraform Registry at [registry.terraform.io/providers/wrexer/wrexer/latest](https://registry.terraform.io/providers/wrexer/wrexer/latest):
 
 ```hcl
 terraform {
