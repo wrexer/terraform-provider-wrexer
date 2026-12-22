@@ -1,0 +1,17 @@
+# Binaries
+terraform-provider-wrexer
+*.exe
+
+# Terraform state & local dirs
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfvars
+!*.tfvars.example
+override.tf
+override.tf.json
+
+# Keys
+*.pem
