@@ -64,7 +64,7 @@ Create API keys in **Wrexer Console → Settings → API Keys**.
 
 ## Remote State Tip
 
-You can practice remote Terraform state on Wrexer by creating a `wrexer_database` with `engine = "minio"` (S3-compatible) and pointing Terraform's `backend "s3"` at it, or by using HCP Terraform / Cloudflare R2 / S3.
+For Terraform running from your laptop or CI (e.g., GitHub Actions), store state locally (default for learning) or use a publicly reachable remote backend like **Cloudflare R2** (free S3-compatible tier), **AWS S3**, or **HCP Terraform**. *(Wrexer's Managed **MinIO S3** has no public port on `:9000` by design, so it cannot be reached by `backend "s3"` from outside your cluster namespace.)*
 
 ## More Guides
 

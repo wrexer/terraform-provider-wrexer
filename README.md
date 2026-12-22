@@ -78,7 +78,7 @@ provider_installation {
 - [examples/complete/main.tf](examples/complete/main.tf) — Database → App + HPA + Alias, MicroVM + LVM volume + Ansible `inventory.ini` generation, and a Kubernetes cluster exporting `kubeconfig`.
 
 ## Remote State Tip (Learn Remote Backends on Wrexer)
-Spin up a `wrexer_database` with `engine = "minio"` (S3-compatible) and point Terraform's `backend "s3"` at it, or add a small `/api/terraform/state/:name` HTTP backend endpoint to `control-plane-backend`.
+For Terraform running from your laptop or CI (e.g., GitHub Actions), store state locally (default for learning) or use a publicly reachable remote backend like **Cloudflare R2** (free S3-compatible tier), **AWS S3**, or **HCP Terraform**. *(Wrexer's Managed **MinIO S3** has no public port on `:9000` by design, so it cannot be reached by `backend "s3"` from outside your cluster namespace.)*
 
 ## Notes
 - To unlink `connected_database_id` from an app after linking it, remove the injected `DATABASE_URL` (or `S3_*`) env var in the Wrexer UI or replace the app.
